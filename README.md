@@ -69,49 +69,49 @@ The global Master Data Management (MDM) market is estimated at **$18B–$29B in 
 
 
 
-- **[Pimcore](https://github.com/pimcore/pimcore)** [![GitHub stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
+- **[Pimcore](https://github.com/pimcore/pimcore)** [![GitHub_Stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
 
   **Open-core Data & Experience Management Platform**—combines **MDM, PIM, DAM, and CMS** in one PHP/Symfony stack . **Deployment**: self-hosted, any cloud, PaaS, Docker, Kubernetes—full control over infrastructure . **Openness**: open APIs (REST, GraphQL), open standards, **freely available Community Edition**; Professional, Enterprise, and PaaS editions are commercial . **Extensibility**: PHP/Symfony codebase enables unlimited customization . **Risk**: low vendor lock-in—open standards, standard database, portable data, no proprietary runtime dependencies . **Critical caveat**: **no SOC 2 or ISO 27001 certification**—self-hosted ensures data sovereignty, but compliance certification is your responsibility . **Time-to-market**: framework approach offers maximum flexibility but requires more initial development than turnkey SaaS . **Best for**: organizations wanting MDM, PIM, and DAM on one open-core platform with full hosting control and low lock-in.
 
 
 
-- **[Splink](https://github.com/moj-analytical-services/splink)** [![GitHub stars](https://img.shields.io/github/stars/moj-analytical-services/splink?style=social&color=white)](https://github.com/moj-analytical-services/splink/stargazers)  
+- **[Splink](https://github.com/moj-analytical-services/splink)** [![GitHub_Stars](https://img.shields.io/github/stars/moj-analytical-services/splink?style=social&color=white)](https://github.com/moj-analytical-services/splink/stargazers)  
 
   **Probabilistic record linkage and entity resolution library** (Python, MIT)—built for deduplicating and linking millions of records at scale across DuckDB, Spark, Athena, and SQLite. **Best for**: data engineering teams building custom entity-resolution pipelines as the matching engine of a modern MDM stack.
 
 
 
-- **[Zingg](https://github.com/zinggAI/zingg)** [![GitHub stars](https://img.shields.io/github/stars/zinggAI/zingg?style=social&color=white)](https://github.com/zinggAI/zingg/stargazers)  
+- **[Zingg](https://github.com/zinggAI/zingg)** [![GitHub_Stars](https://img.shields.io/github/stars/zinggAI/zingg?style=social&color=white)](https://github.com/zinggAI/zingg/stargazers)  
 
   **AI-powered entity resolution and identity resolution engine** (Java/Python/Spark)—uses machine learning to match, deduplicate, and build golden records across large datasets with minimal manual rule writing. **Best for**: teams wanting scalable ML-driven entity resolution without enterprise SaaS lock-in.
 
 
 
-- **[AtroCore](https://github.com/atrocore/atrocore)** [![GitHub stars](https://img.shields.io/github/stars/atrocore/atrocore?style=social&color=white)](https://github.com/atrocore/atrocore/stargazers)  
+- **[AtroCore](https://github.com/atrocore/atrocore)** [![GitHub_Stars](https://img.shields.io/github/stars/atrocore/atrocore?style=social&color=white)](https://github.com/atrocore/atrocore/stargazers)  
 
   **Enterprise-ready, highly configurable Business Application Platform** (PHP)—ready-made solutions for **MDM, PIM, DAM**, and more . **Best for**: organizations wanting a configurable platform for complex data management, system integration, and custom business applications.
 
 
 
-- **[miniMDM](https://github.com/planemarlin/minimdm)** [![GitHub stars](https://img.shields.io/github/stars/planemarlin/minimdm?style=social&color=white)](https://github.com/planemarlin/minimdm/stargazers)  
+- **[miniMDM](https://github.com/planemarlin/minimdm)** [![GitHub_Stars](https://img.shields.io/github/stars/planemarlin/minimdm?style=social&color=white)](https://github.com/planemarlin/minimdm/stargazers)  
 
   **Minimal, lightweight open-source MDM application** (MIT)—web interface, REST API, PostgreSQL backend . **Features**: define data objects in YAML/JSON config; CRUD through web UI or API; **lifecycle states** (draft → active → retired) with editing active records creating draft copies; **lifecycle policy flags** (`requires_draft`, `allow_retire`, `allow_direct_active_import`); **config-based validation rules** (`min`/`max`, `char_class`, `required_if`, `forbidden_if_absent`, cross-field `compare`) that **flag** rather than block saves; **duplicate detection** (same email/phone/name+country, case/spacing/punctuation ignored)—records flagged, never blocked or merged, reviewed on Duplicates page; **full record versioning** with revert; **complete audit log**; **data ownership & stewardship** fields; **inbound webhook receiver** (`POST /api/inbound/{schema}/{object}`) with YAML field mapping and draft lifecycle; **JWT authentication** with four roles (Viewer, Editor, Publisher, Admin); **schema-based access control**; **bulk import/export** (CSV/TSV/JSON, upsert by key); **full-text search**; **cross-object references and parent-child hierarchies** . **Requirements**: Python 3.11+, PostgreSQL 15+, or Docker . **Best for**: teams wanting a minimal, config-driven MDM application with governance flags and duplicate detection—without a full platform commitment.
 
 
 
-- **[PieMDM](https://github.com/pieteams/piemdm)** [![GitHub stars](https://img.shields.io/github/stars/pieteams/piemdm?style=social&color=white)](https://github.com/pieteams/piemdm/stargazers)  
+- **[PieMDM](https://github.com/pieteams/piemdm)** [![GitHub_Stars](https://img.shields.io/github/stars/pieteams/piemdm?style=social&color=white)](https://github.com/pieteams/piemdm/stargazers)  
 
   **Open-source enterprise MDM system** (Go/Vue)—provides master data modeling, role-based access control, workflow approvals, and API-driven integration. **Best for**: teams looking for a lightweight Go/Vue-based MDM hub with built-in approval workflows.
 
 
 
-- **[UnoPim Master Data Management](https://github.com/unopim/master-data-management)** [![GitHub stars](https://img.shields.io/github/stars/unopim/master-data-management?style=social&color=white)](https://github.com/unopim/master-data-management/stargazers)  
+- **[UnoPim Master Data Management](https://github.com/unopim/master-data-management)** [![GitHub_Stars](https://img.shields.io/github/stars/unopim/master-data-management?style=social&color=white)](https://github.com/unopim/master-data-management/stargazers)  
 
   **Open-source MDM package that turns UnoPim into a hub for governed master data**—sites, suppliers, customers, equipment, locations, or any business entity you model . **Core capabilities**: **configurable entity types** (fields, label, icon, menu position, record code strategy) with immutable schema versions; **golden records with lifecycle** (draft → active → retired → merged → erased) with optimistic locking and full history; **hierarchies and relations** (materialized paths for fast subtree reads, relation types with cardinality); **matching and match inbox** (score candidates with exact/fuzzy/token/phonetic/numeric/date comparators, stewards accept/create/reject, no double decisions); **merge, unmerge, and survivorship** (source priority, most recent, most complete, keep target, or manual choice); **code lists** (versioned, translatable, with aliases); **approvals** (maker-checker); **data access grants** (scoped by role/user/subtree); **import/export** (CSV/XLSX, JSONL/CSV to Laravel filesystem disks); **REST API** (`/api/v1/rest/masterdata` with OAuth2, API ACL, cursor pagination, ETags, Idempotency-Key, upsert by source system ID) . **Database**: MySQL 8.0.32+, MariaDB 10.11/11.8 LTS, or PostgreSQL 16 . **Best for**: organizations wanting a dedicated open-source MDM package with golden records, stewardship, matching, and survivorship—running alongside PIM or standalone.
 
 
 
-- **[Yugandhar Open MDM Hub](https://github.com/yugandhar-mdm/yugandhar-open-mdm-hub)** [![GitHub stars](https://img.shields.io/github/stars/yugandhar-mdm/yugandhar-open-mdm-hub?style=social&color=white)](https://github.com/yugandhar-mdm/yugandhar-open-mdm-hub/stargazers)  
+- **[Yugandhar Open MDM Hub](https://github.com/yugandhar-mdm/yugandhar-open-mdm-hub)** [![GitHub_Stars](https://img.shields.io/github/stars/yugandhar-mdm/yugandhar-open-mdm-hub?style=social&color=white)](https://github.com/yugandhar-mdm/yugandhar-open-mdm-hub/stargazers)  
 
   **Open-source, self-hosted customer master data hub** (Apache 2.0)—**450+ documented services** (50+ composites, 400+ base-table services) . **Capabilities**: extensible customer model (people, organizations, accounts, addresses, phones, identifiers, groups, vehicles, preferences, properties, relationships); embedded validations, business rules, and **match-and-merge framework**; multilingual reference data; event management; paginated retrieval and search; **row-level audit history**; role-based authorization; JSR 107-compliant Ehcache caching . **Stack**: REST, ActiveMQ messaging, Spring Boot, Hibernate, JBoss, Maven, JTA transaction management . **Deployment**: Linux (CentOS, Ubuntu tested); MariaDB or Oracle preconfigured; Spring Boot embedded (Tomcat) or JEE container (JBoss EAP 7.1+) . **Critical caveats**: **no published GitHub releases**—review documentation and contact process before rollout; **no stated security certification**; requires Java JDK 1.8, MariaDB 10.3+/Oracle, Tomcat+ActiveMQ or JBoss-based setup . **Best for**: Linux teams wanting an open codebase for customer master data with validation, matching, and audit features already outlined.
 
